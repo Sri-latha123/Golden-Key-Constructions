@@ -1,4 +1,45 @@
-.venv/
-__pycache__/
-chroma_db/
+# ========================================================
+# Node.js / React / Express
+# ========================================================
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment & Secrets
 .env
+.env.local
+.env.*.local
+server/.env
+client/.env
+
+# ========================================================
+# Python / AI / RAG / ChromaDB
+# ========================================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+chroma_db/
+Golden-Key-Constructions/chroma_db/
+
+# ========================================================
+# IDE / Editor / OS Files
+# ========================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
