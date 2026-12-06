@@ -1,0 +1,175 @@
+{
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "500 kWp Grid-Tied Solar Plant for District Collectorate",
+      "category": "solar",
+      "clientType": "Government",
+      "department": "Public Works Department (PWD) & State Energy Agency",
+      "tenderNumber": "PWD/SOLAR/2024/T-118",
+      "location": "Central Administrative Zone",
+      "capacityOrArea": "500 kWp Rooftop & Carport",
+      "budget": "₹ 2.85 Crores",
+      "completionDate": "2024-08-15",
+      "status": "Completed",
+      "image": "https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1000&q=80",
+      "description": "Turnkey EPC solar installation covering 4 government administrative buildings with bi-directional net-metering and cloud SCADA monitoring.",
+      "featured": true,
+      "metrics": {
+        "annualGeneration": "7.5 Lakh Units (kWh)",
+        "co2Offset": "620 Tons / Year"
+      }
+    },
+    {
+      "id": "proj-2",
+      "title": "Multi-Speciality District Government Hospital Complex",
+      "category": "govt",
+      "clientType": "Government",
+      "department": "Health & Family Welfare Engineering Wing",
+      "tenderNumber": "HFW/INFRA/2023/WB-450",
+      "location": "North District Medical Hub",
+      "capacityOrArea": "1,20,000 sq.ft Built-up Area",
+      "budget": "₹ 18.5 Crores",
+      "completionDate": "2024-11-30",
+      "status": "Completed",
+      "image": "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=1000&q=80",
+      "description": "Constructed 4-storey hospital block with state-of-the-art seismic compliance, emergency trauma center, oxygen plant foundation, and pre-engineered structures.",
+      "featured": true,
+      "metrics": {
+        "floors": "G + 4",
+        "beds": "250 Bed Capacity"
+      }
+    },
+    {
+      "id": "proj-3",
+      "title": "1.2 MW Industrial Rooftop Solar for Synergy Logistics Park",
+      "category": "solar",
+      "clientType": "Commercial",
+      "department": "Industrial EPC Division",
+      "tenderNumber": "COMM/SOLAR/2024/09",
+      "location": "State Industrial Development Corridor",
+      "capacityOrArea": "1.2 MWp Mono PERC",
+      "budget": "₹ 5.20 Crores",
+      "completionDate": "2024-03-20",
+      "status": "Completed",
+      "image": "https://images.unsplash.com/photo-1508873696983-2df57046475a?auto=format&fit=crop&w=1000&q=80",
+      "description": "Designed, engineered, and commissioned 1.2 MW high-efficiency Tier-1 solar array reducing logistics park grid dependency by 68%.",
+      "featured": true,
+      "metrics": {
+        "annualGeneration": "18.2 Lakh Units",
+        "paybackPeriod": "3.4 Years"
+      }
+    },
+    {
+      "id": "proj-4",
+      "title": "Municipal 4-Lane Arterial Flyover & Approach Roads",
+      "category": "govt",
+      "clientType": "Government",
+      "department": "Municipal Corporation & Road Development Agency",
+      "tenderNumber": "MC/ROADS/2023/FL-12",
+      "location": "Ring Road Junction",
+      "capacityOrArea": "1.85 km Elevated Corridor",
+      "budget": "₹ 34.0 Crores",
+      "completionDate": "2025-06-30",
+      "status": "Ongoing",
+      "image": "https://images.unsplash.com/photo-1541888946425-d0fbb18615f3?auto=format&fit=crop&w=1000&q=80",
+      "description": "Heavy civil engineering project featuring prestressed concrete girders, reinforced earth walls, stormwater drainage, and LED high-mast smart lighting.",
+      "featured": false,
+      "metrics": {
+        "length": "1.85 km",
+        "progress": "78% Complete"
+      }
+    },
+    {
+      "id": "proj-5",
+      "title": "Solar Powered Agricultural Irrigation Micro-Grid (25 Villages)",
+      "category": "solar",
+      "clientType": "Government",
+      "department": "Renewable Energy Development Agency (KUSUM Component)",
+      "tenderNumber": "REDA/KUSUM/2024/PKG-03",
+      "location": "Rural Farming Belt",
+      "capacityOrArea": "75 Solar Pump Units (7.5 HP each)",
+      "budget": "₹ 4.10 Crores",
+      "completionDate": "2024-10-10",
+      "status": "Completed",
+      "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=1000&q=80",
+      "description": "Deployment of standalone solar water pumps under the central PM-KUSUM initiative, benefiting over 400 marginal farmers with reliable daytime power.",
+      "featured": true,
+      "metrics": {
+        "pumpsInstalled": "75 Units",
+        "acresIrrigated": "1,250 Acres"
+      }
+    },
+    {
+      "id": "proj-6",
+      "title": "GoldenKey Commercial Trade Center & Corporate Towers",
+      "category": "construction",
+      "clientType": "Commercial",
+      "department": "Private Civil Construction Division",
+      "tenderNumber": "GK/COMM/2023/TC-01",
+      "location": "CBD Financial Express Highway",
+      "capacityOrArea": "85,000 sq.ft Premium Commercial",
+      "budget": "₹ 14.2 Crores",
+      "completionDate": "2024-05-15",
+      "status": "Completed",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+      "description": "Integrated commercial complex featuring double-glazed curtain walls, IGBC Gold green building compliance, and integrated rooftop solar canopy.",
+      "featured": false,
+      "metrics": {
+        "certification": "IGBC Green Gold",
+        "floors": "B + G + 7"
+      }
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq-101",
+      "name": "Rajesh Kumar Sharma",
+      "email": "rajesh.sharma@gmail.com",
+      "phone": "+91 98765 43210",
+      "division": "Solar Energy",
+      "projectType": "Residential Rooftop (PM Surya Ghar Subsidy)",
+      "estimatedBudget": "₹ 1,80,000",
+      "roofAreaOrPlotSize": "650 sq.ft Terrace",
+      "location": "Indira Nagar, Sector 4",
+      "message": "Interested in installing 3kW on-grid solar system to claim Central Govt subsidy. Need site survey.",
+      "status": "Inspection Scheduled",
+      "createdAt": "2024-11-16T10:30:00.000Z"
+    },
+    {
+      "id": "inq-102",
+      "name": "Executive Engineer - PWD Div 3",
+      "email": "ee-pwd-infra@gov.in",
+      "phone": "+91 94251 12345",
+      "division": "Govt Tender Inquiry",
+      "projectType": "Government Civil Infrastructure & Solar Carports",
+      "estimatedBudget": "₹ 1.2 Crores",
+      "roofAreaOrPlotSize": "Collectorate Campus",
+      "location": "District Headquarters",
+      "message": "Pre-bid clarification regarding technical qualification criteria for Class-A civil contractor with solar EPC capability.",
+      "status": "Feasibility Review",
+      "createdAt": "2024-11-17T14:15:00.000Z"
+    },
+    {
+      "id": "inq-103",
+      "name": "Apex Auto Components Ltd",
+      "email": "procurement@apexauto.in",
+      "phone": "+91 98230 98765",
+      "division": "Civil Construction",
+      "projectType": "Industrial Heavy Warehouse & Machine Foundations",
+      "estimatedBudget": "₹ 3.5 Crores",
+      "roofAreaOrPlotSize": "35,000 sq.ft Factory Shed",
+      "location": "SIPCOT / MIDC Phase 2",
+      "message": "Requesting turnkey quotation for expanding our manufacturing bay including heavy crane gantry beams and PEB roofing.",
+      "status": "Quotation Sent",
+      "createdAt": "2024-11-18T09:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "totalSolarKW": "3,450 kW+",
+    "govtTendersExecuted": "28+",
+    "civilSqFtBuilt": "6,50,000+ sq.ft",
+    "carbonOffsetTons": "4,200 Tons",
+    "satisfiedClients": "350+"
+  }
+}
